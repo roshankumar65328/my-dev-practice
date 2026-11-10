@@ -1,5 +1,6 @@
 1. Terminal kya hota hai?
 Terminal ek text-based interface hai jiske through hum computer ko commands dekar instructions dete hain.
+Window User install git bash, Mac User already have Z-shell
 
 Normally hum computer ko mouse se operate karte hain:
 - Folder open karna.
