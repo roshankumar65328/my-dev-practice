@@ -10,6 +10,11 @@ Normally hum computer ko mouse se operate karte hain:
 - Application run karna.
 Lekin Terminal mein hum yehi kaam commands likhkar kar sakte hain.
 
+Shell = a program running on terminal
+
+for use git commands / general commands on window download Git Bash.
+for mac generally pre installed terminal called Z-Shell
+
 
 Example:
 Normally File Explorer mein folder create karne ke liye Right Click → New Folder karte hain.
