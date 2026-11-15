@@ -74,20 +74,32 @@ Examples:
 # Current directory check karna
 pwd
 
-# Current folder ke andar files dekhna
-dir
-
 # Kisi folder ke andar jaana
 cd Documents
 
+# Current folder ke andar files dekhna
+dir
+                                             // dir / ls dono same hi hai 
+# Current folder ke ander ke files
+ls
+
 # Ek folder peeche jaana
 cd ..
+
+# 2 step ek sath piche jane ke liye 
+cd ../..
 
 # Root directory mein jaana
 cd /
 
 # Terminal screen clear karna
 cls
+
+cd desktop         // relative path for current available directories 
+cd \Users\Roshan Kumar\desktop        // absolute path starts from starting point 
+
+jo hamare computer ki root directory hoti hai usse kehte hai  ->  / (slash)
+jo hamare computer system ki home directory hai isse user bhi keh sakte hai  ->  cd ~
 
 
 
@@ -116,18 +128,32 @@ Remove-Item	        PowerShell mein file ya folder remove karta hai.
 Examples:
 # New folder create karna
 mkdir MyProject
+mkdir absolute path starting from \ (slash) to end folder with folder name that we want to create 
 
 # Multiple folders create karna
 mkdir HTML CSS JavaScript
 
 # New file create karna
 New-Item index.html
+touch index.html        // touch command used to change file access and modification times, if file not available then it creates the file, this command will work on bash terminal
 
 # JavaScript file create karna
 New-Item script.js
 
 # Empty folder delete karna
 rmdir MyProject
+rm file_name       // file delete / only file deletion
+rmdir folder_name     // delete only empty folder 
+rm -rf folder_name    // delete recursively whole folder content with folder also 
+
+
+flags => flags are characters that we pass with commands to modify their behavior
+man ls = give information about ls command
+mkdir = give info about mkdir command
+
+ls -l = it shows the list directory in long format.    -l (flag)
+ls -a = show all the directory & files included hidden. -a (flag) 
+  
 
 
 C. Files aur folders manage karna
@@ -137,28 +163,28 @@ Move-Item	                File/folder move karta hai.
 Rename-Item	                File/folder rename karta hai.
 Remove-Item	                File/folder delete karta hai.
 Get-Content	                File ka content read karta hai (PowerShell).
-cat	                        File content read karta hai (Git Bash/Linux/macOS).
+cat	                      File content read karta hai (Git Bash/Linux/macOS).
 Get-ChildItem -Recurse	    Current folder aur uske subfolders ki listing deta hai.
 
 
 Examples:
 # File copy karna
-Copy-Item index.html backup.html
+Copy-Item index.html backup.html       // index.html se data backup.html me copy ho jayega
 
 # File move karna
-Move-Item index.html HTML/
+Move-Item index.html HTML/       // index.html file ko current folder se HTML folder me move karega.
 
 # File rename karna
-Rename-Item script.js app.js
+Rename-Item script.js app.js     //  current folder me script.js ka naam change karke app.js kar dega
 
 # File ka content dekhna
-Get-Content app.js
+Get-Content app.js         // file ka poora content terminal me print karega
 
-# Kisi file ko delete karna
-Remove-Item app.js
+# Kisi file/folder ko delete karna
+Remove-Item app.js         // file delete
 
 # Folder aur uske andar ki files list karna
-Get-ChildItem -Recurse
+Get-ChildItem -Recurse        // current folder aur uske saare subfolders ke files aur folders ki list dikhayega. Ye sirf list karta hai; kisi file ko delete, move, ya modify nahi karta.
 
 Caution: Remove-Item aur Remove-Item -Recurse -Force carefully use karein. Ye files permanently remove kar sakte hain.
 
@@ -172,10 +198,10 @@ A. Node.js commands
 Command	                                Work
 node -v	                        Installed Node.js version check karta hai.
 npm -v	                        Installed npm version check karta hai.
-node filename.js	            JavaScript file execute karta hai.
-node --watch filename.js	    File change hone par automatically dobara execute karta hai.
-node	                        Node.js REPL open karta hai, jahan directly JavaScript likh sakte hain.
-.exit	                        Node.js REPL se exit karta hai.
+node filename.js	               JavaScript file execute karta hai.
+node --watch filename.js	      File change hone par automatically dobara execute karta hai.
+node	                           Node.js REPL open karta hai, jahan directly JavaScript likh sakte hain.
+.exit	                           Node.js REPL se exit karta hai.
 
 
 Examples:
@@ -206,19 +232,19 @@ npm (Node Package Manager) ka use JavaScript projects mein packages aur dependen
 Example: Aapko React project mein Axios use karna hai. Axios khud se code likhne ke bajaye npm se install kar sakte hain.
 
 Command                 	            Work
-npm init	                    Naya Node.js project initialize karta hai.
+npm init	                       Naya Node.js project initialize karta hai.
 npm init -y	                    Default settings ke saath package.json create karta hai.
 npm install	                    package.json mein listed dependencies install karta hai.
-npm install package-name	    Specific package install karta hai.
-npm install -D package-name	    Development dependency install karta hai.
-npm uninstall package-name	    Package uninstall karta hai.
+npm install package-name	     Specific package install karta hai.
+npm install -D package-name	  Development dependency install karta hai.
+npm uninstall package-name	     Package uninstall karta hai.
 npm update	                    Installed packages update karta hai, version constraints ke according.
-npm list	                    Installed packages ki list dikhata hai.
-npm list --depth=0	            Sirf direct dependencies dikhata hai.
-npm run script-name	            package.json ka custom script execute karta hai.
+npm list	                       Installed packages ki list dikhata hai.
+npm list --depth=0	           Sirf direct dependencies dikhata hai.
+npm run script-name	           package.json ka custom script execute karta hai.
 npm start	                    start script execute karta hai.
-npm run build	                Project ka build script execute karta hai, agar configured ho.
-npm run dev                 	Development script execute karta hai, agar configured ho.
+npm run build	                 Project ka build script execute karta hai, agar configured ho.
+npm run dev                 	  Development script execute karta hai, agar configured ho.
 npm audit	                    Dependencies mein known security vulnerabilities check karta hai.
 npm cache clean --force	        npm cache clear karta hai (normally zaroorat nahi padti).
 
@@ -274,12 +300,12 @@ npm ci existing node_modules ko replace karke lockfile ke according clean instal
 5. React aur Vite Commands
 React project create karne aur run karne ke liye ye commands useful hain.
 
-Command	                            Work
-npm create vite@latest	    Vite project create karne ka setup start karta hai.
-npm run dev	                Development server start karta hai.
+Command	                             Work
+npm create vite@latest	   Vite project create karne ka setup start karta hai.
+npm run dev	               Development server start karta hai.
 npm run build	            Production build generate karta hai.
-npm run preview	            Production build locally preview karta hai.
-npm install	                Project dependencies install karta hai.
+npm run preview	         Production build locally preview karta hai.
+npm install	               Project dependencies install karta hai.
 
 Complete example:
 # React project create karna
