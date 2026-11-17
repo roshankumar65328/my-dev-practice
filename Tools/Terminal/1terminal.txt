@@ -340,7 +340,7 @@ Ctrl + C
 
 6. TypeScript Commands
 Aap TypeScript bhi seekh rahe hain, isliye ye commands bhi important hain.
-
+ 
 Command	                    Work
 tsc -v	            TypeScript compiler version check karta hai.
 tsc --init	        TypeScript configuration file create karta hai.
@@ -455,7 +455,7 @@ git remote add origin https://github.com/username/repository.git
 git branch -M main
 
 # GitHub par code upload
-git push -u origin main
+git push -u origin main 
 
 Agar repository pehle se clone ki hui hai, to dobara git init ya git remote add origin karne ki zaroorat nahi hoti.
 
@@ -531,7 +531,7 @@ Important: Ping fail hone ka matlab hamesha ye nahi hota ki destination down hai
 
 
 
-9. System Information aur Process Management Commands
+9. System Information aur Process Management Commands    //  PowerShell
 Terminal se aap apne computer ki system information aur running applications bhi check kar sakte hain.
 
 Command	                    Work
@@ -579,13 +579,13 @@ taskkill /PID 1234 /F mein 1234 example PID hai. Aapko actual PID use karni hogi
 10. Internet aur File Download Commands
 Terminal se internet resources access karna, files download karna aur APIs test karna bhi possible hai.
 
-Command	                    Work
-curl URL	        URL se data request karta hai.
-curl -I URL	        HTTP response headers check karta hai.
-curl -o file URL	URL se file download karke specified naam se save karta hai.
-Invoke-WebRequest	PowerShell mein HTTP requests bhejta hai.
-Invoke-RestMethod	APIs se data retrieve aur JSON responses process karne mein useful hai.
-ssh user@host	    Remote machine se secure connection establish karta hai.
+Command	                      Work
+curl URL	            URL se data request karta hai.
+curl -I URL	         HTTP response headers check karta hai.
+curl -o file URL  	URL se file download karke specified naam se save karta hai.
+Invoke-WebRequest	   PowerShell mein HTTP requests bhejta hai.
+Invoke-RestMethod	   APIs se data retrieve aur JSON responses process karne mein useful hai.
+ssh user@host	      Remote machine se secure connection establish karta hai.
 
 Examples:
 # Website ka response check karna
@@ -678,8 +678,8 @@ node --help
 Ye commands aapko projects ke saath kaam karte waqt milengi.
 
 Command	                    Work
-code .	            Current folder VS Code mein open karta hai.
-code filename	    Specific file VS Code mein open karta hai.
+code .	            Current folder VSCode mein open karta hai.
+code filename	    Specific file VSCode mein open karta hai.
 npx	                npm ke through package binaries execute karta hai.
 npx create-vite	    Vite project generator execute karta hai.
 npx tsc	            TypeScript compiler execute karta hai.
@@ -711,15 +711,15 @@ npm run
 14. Kuch important commands jo PowerShell aur CMD mein alag hain
 Aapke laptop mein Windows aur VS Code Terminal use hota hai, isliye ye difference samajhna important hai.
 
-Task	                        PowerShell	                    CMD
-Current directory	        Get-Location / pwd	                cd
-Files list	                Get-ChildItem / dir	                dir
-Clear screen	             Clear-Host / cls	                cls
-File content	                Get-Content	                    type
+Task	                        PowerShell	                   CMD
+Current directory	        Get-Location / pwd	                 cd
+Files list	                Get-ChildItem / dir	              dir
+Clear screen	             Clear-Host / cls	                 cls
+File content	                Get-Content	                 type
 Environment variable	         $env:PATH	                   %PATH%
-File delete	                    Remove-Item	                    del
-Folder delete	            Remove-Item -Recurse	          rmdir /s
-Process list	                Get-Process	                  tasklist
+File delete	                 remove-Item   	                 del
+Folder delete	            Remove-Item -Recurse	            rmdir /s
+Process list	                Get-Process	               tasklist
 
 Ek important baat: Har command har Terminal mein same tarah kaam nahi karti. CMD, PowerShell, Git Bash aur Linux shells ke syntax mein differences hote hain.
 
@@ -856,3 +856,13 @@ Terminal practice checklist
 8. Google ko ping karke connectivity check karein.
 9. Apne laptop ka IP address check karein.
 10. Running processes ki list dekhein.
+
+
+
+Aap jab development karte hain, toh yaad rakhiye:
+- Git Bash: Git commands, Linux-style commands aur development workflows ke liye.
+- PowerShell: Windows administration, system management aur PowerShell scripting ke liye.
+- CMD: Basic Windows commands aur legacy scripts ke liye.
+Teeno terminal hain, lekin inki command languages alag hain. Isliye ek terminal ki har command doosre terminal mein nahi chalegi.
+
+Meri recommendation: Aap Git Bash aur PowerShell dono seekhiye. Web development ke saath Windows system commands bhi samajh aayengi.
