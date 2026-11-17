@@ -771,8 +771,7 @@ Vercel par deployment ke liye GitHub repository connect karke automatic deployme
 16. Kaun-si commands sabse pehle yaad karni chahiye?
 Saari commands ek saath yaad karne ki zaroorat nahi hai. Main aapko priority ke according divide kar raha hoon.
 
-Level 1 – Must Know
-Highest priority
+Level 1 – Must Know Highest priority
 
 Daily development ke liye
 pwd
@@ -790,8 +789,7 @@ code .
 
 
 
-Level 2 – Developer Essentials
-Important
+Level 2 – Developer Essentials Important
 
 npm uninstall
 npm list
@@ -808,8 +806,7 @@ git log
 
 
 
-Level 3 – System & Networking
-Additional skills
+Level 3 – System & Networking Additional skills
 
 ipconfig
 ipconfig /all
