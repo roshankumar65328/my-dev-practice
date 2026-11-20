@@ -8,7 +8,7 @@ let arr = [2, 4, 6, 8];
 console.log(arr[0])
 console.log(arr[1])
 
-console.log(typeof(arr.toString()))    // convert array to string, it create a new string, conversion
+console.log(typeof(arr.toString()))    // string, convert array to string, it create a new string, conversion
 console.log(arr)     // it is still array in nature
 console.log(typeof(arr))      // array ka type object hi aata hai
 console.log(arr.join(" and "))    // array ki every value ke baad join kardo "and"

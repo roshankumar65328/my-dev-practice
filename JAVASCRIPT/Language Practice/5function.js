@@ -28,7 +28,7 @@ function sum (a,b,c = 33) {
     return a+b+c
 }
 
-
+ 
 //calling with differnt-differnt parameters
 result1 = sum(3,2);
 result2 = sum(7,5);

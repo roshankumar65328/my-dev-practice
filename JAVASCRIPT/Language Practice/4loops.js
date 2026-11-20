@@ -101,7 +101,7 @@ while(i<9) {
 //do while loop
 let  r = 10;
 do{
-    console.log(r);
+console.log(r);
     i++;
 }while(i<5);
 

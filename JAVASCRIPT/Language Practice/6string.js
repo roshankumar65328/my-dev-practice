@@ -28,11 +28,11 @@ let b = "Roshan"
 console.log(b.toUpperCase())   // string to uppercase
 console.log(b.toLowerCase())   // string to lowercase
 console.log(b.length)          // length of string
-console.log(b.slice(1,5))      // 1 index se leke 5 index tak, 5th index not included
+console.log(b.slice(1,5))      // 1 index se leke 5 index tak, 5th index not included, index count from zero(0)
 console.log(b.slice(1))        // 1 se end tak
 
 console.log(b.replace("sh" , "777"))     // ro777an jaha se hata hai whi lagega sab updation
-console.log(b.concat(a, "noni" , "Rahul" , "ratan"))
+console.log(b.concat(a, "noni" , "Rahul" , "ratan"))    // RoshanRoshannoniRahulratan
 
 console.log(b)  //it will actually same that we assigned first time,the all above are new string bcoz string is "immutale"
 
