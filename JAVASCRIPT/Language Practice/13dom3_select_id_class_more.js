@@ -12,13 +12,13 @@ document.getElementById("redbox").style.backgroundColor = "red"    // ye id ko t
 
 
 // this will not work
-// document.querySelectorAll(".box").style.backgroundColor = "skyblue"  // querySelectorAll hame NodeList deta hai aurp, .style property HTML Element par hi lagta hai
+// document.querySelectorAll(".box").style.backgroundColor = "skyblue"  // querySelectorAll hame NodeList deta hai aurzz, .style property HTML Element par hi lagta hai
 // we can't use querySelectorAll directly as it select all given term as given(.box) 
-// console.log(document.querySelectorAll(".box"))    // querySelector hame NodeList dega
+// console.log(document.querySelectorAll(".box"))    // querySelectorAll hame NodeList dega
 
 
+// HTML Collection pe hum direct forEach loop nahi chala sakte, first convert collection -> Array, Array.from(collection_variable), note - ye teeno live in nature hote hai
 // ye sab HTML COLLECTION denge, matlab inme HTML tag honge,
-// HTML Collection pe hum direct forEach loop nahi chala sakte, first convet collection -> Array, Array.from(collection_variable), note - ye teeno live in nature hote hai
 // document.getElementsByClassName("box");
 // document.getElementsByTagName("div");
 // document.body.children 
@@ -75,7 +75,7 @@ document.getElementById("redbox").style.backgroundColor = "red"    // ye id ko t
 // document.images	Images
 // document.links	Links
 // document.body.children	Body ke direct child elements
-// element.children	Kisi element ke direct child elements
+// element.children	  Kisi element ke direct child elements
 // Yaad rakhein: HTMLCollection mein HTML elements hote hain. Ye collections aam taur par live hote hain aur inmein built-in forEach() method nahi hota.
 
 

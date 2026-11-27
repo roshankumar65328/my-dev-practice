@@ -13,7 +13,42 @@
   width: calc(20%);
   line-height: 130px;
   margin: 20px 20px;
-  background: #ddd;    /* Shorthand property hai; color ke saath image, position, repeat aur doosri background settings bhi set kar sakti hai. */
+  background: #ddd;    /* yaha background-color:  ;  Shorthand property hai; color ke saath image, position, repeat aur doosri background settings bhi set kar sakti hai. */
+
+/* background-image	            Background mein image lagana */
+
+/* BACKGROUND PROPERTIES */
+
+/* Background color */
+/* background-color: red; */
+
+/* Background image */
+/* background-image: url("image.jpg"); */
+
+/* Image repeat control */
+/* background-repeat: no-repeat; */
+
+/* Image position */
+/* background-position: center; */
+
+/* Image size */
+/* background-size: cover; */
+
+/* Image scrolling behavior */
+/* background-attachment: fixed; */
+
+/* Background positioning area */
+/* background-origin: padding-box; */
+
+/* Background painting area */
+/* background-clip: border-box; */
+
+/* Shorthand: multiple properties together */
+/* background: url("image.jpg") no-repeat center / cover; */
+
+/* Multiple backgrounds: first layer is on top */
+/* background: linear-gradient(rgba(0,0,0,0.5), transparent) , url("image.jpg") center / cover no-repeat; */
+
   cursor: pointer;
   color: #FFF;
   text-align: center;
@@ -31,6 +66,7 @@
 }
 
 .box:hover .scaleX {
+/* .box .scaleX:hover { */
   transform: scaleX(1.5);
 }
 

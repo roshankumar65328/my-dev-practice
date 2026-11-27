@@ -8,6 +8,11 @@ document.body.firstElementChild.childNodes   // will show the text with html tag
 document.body.firstElementChild.children  // will show only html element
 document.body.firstElementChild.children[0]   //so on....
 document.body.firstElementChild.children[1]  //so on....
+console.log(document.body.childNodes);   // NodeList, aata hai childNodes me
+console.log(document.body.children);   // HTML Collection, children se aata hai
+console.log(document.body.firstElementChild);    // direct tag
+
+
 
 document.body.childNodes[0]   // it will count blank space
 document.body.childNodes[1]
@@ -38,6 +43,8 @@ document.body.firstElementChild.children[3].previousSibling    // sibling me tex
 document.body.firstElementChild.children[3].nextElementSibling   // it count only element
 
 document.body.firstElementChild.children[3].parentElement   // parent element dega
+console.log(document.body.firstElementChild.children[3].parentElement);
+
 
 document.body.children[1]   // direct body se childeren[1] dega
 console.log(document.body.children[1].rows)   // children[1] rows dega 

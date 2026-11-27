@@ -1,5 +1,5 @@
 console.log("Roshan / Noni")
-        // .container ke ander ka html
+        // .container ke ander ka html/text
 console.log(document.querySelector(".container").innerHTML)   // pehla .container ka html/text
 console.log(document.querySelector(".box").innerText)     // pehla .box ke ander ka text/html
 
